@@ -40,7 +40,7 @@ The format of the version numbers is `<release>.<feature>.<patch>`. In summary,
 
 * A **patch** is a bug fix or minor change (e.g. adding a getter method to an existing class).
 
-## Feature Branches and Pull Requests
+### Feature Branches and Pull Requests
 
 * Never merge a branch immediately into `master`. Always create a pull request (PR) instead.
 
@@ -58,7 +58,7 @@ If at any point you observe a bug in the code:
 
 * If the release branch is updated while you are developing your feature, make sure to `rebase` (do not merge). This is covered in the example below.
 
-### Example
+### Detailed Workflow Example
 
 Suppose we are on release 3.0.0. Then, a PR with the initial branch `3.0.0-music-box` is created (pointed at `master`). The PR will not be merged until all of the release features are ready.
 
@@ -92,6 +92,6 @@ The syntax for this command is `<local-branch>:<remote-branch>`, i.e. you are pu
 
 Now, create a PR pointing toward `3.0.0-music-box` (there should be no merge conflicts!). When your PR is ready to be merged, then the release branch will simply perform a fast-forward merge to your feature branch. Nice!
 
-## Pull Request Review
+### Pull Request Review
 
 Each PR must have at least one reviewer, who looks through all of the code changes. For most changes, the PR reviewer need only look at the code itself, trusting that the author has tested the changes in the game. However, for major changes, the PR reviewer should also pull down the branch and test the new features before approval.
