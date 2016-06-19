@@ -33,3 +33,9 @@ First, clone the repository onto your local machine.
 * `src/project_rpg/resources`: Home of the image and audio files.
 
 ## The Make Utility
+
+The Make utility is a convenience tool for compiling and running the game. The Make utility should always be used from the `src` directory. The current commands are:
+
+* `make`: Compiles all Java files with the dependencies.
+* `make clean`: Sometimes, changes in the code are not reflected in the class files after compilation. When you suspect that this may be the case, use the `make clean` command to remove `.class` files in order to have a clean working directory.
+* `make run`: Launches the game with the dependencies.
