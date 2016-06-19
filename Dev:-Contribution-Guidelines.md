@@ -48,7 +48,7 @@ If at any point you observe a bug in the code:
 2. If the bug occurs in a feature branch that someone else is working on, then branch out and create a patch branch with the fix. Then, create a PR pointed at the feature branch. The goal is to ensure that only one person is working on each feature branch.
 3. If the bug is on the release branch, then branch out from the release branch and create a patch branch, which is pointed at the release branch.
 
-If the release branch is updated while you are developing your feature, make sure to `rebase` (do not merge).
+If the release branch is updated while you are developing your feature, make sure to `rebase` (do not merge). This is covered in the example below.
 
 ### Example
 
