@@ -95,3 +95,13 @@ Now, create a PR pointing toward `3.0.0-music-box` (there should be no merge con
 ### Pull Request Review
 
 Each PR must have at least one reviewer, who looks through all of the code changes. For most changes, the PR reviewer need only look at the code itself, trusting that the author has tested the changes in the game. However, for major changes, the PR reviewer should also pull down the branch and test the new features before approval.
+
+### Issues
+
+GitHub issues follow the naming convention `<importance>/<name>`, where `importance` is either `release`, `feature`, or `patch`, and `name` is a short descriptive explanation of the issue.
+
+* At the start of a development cycle, one `release` issue is created which contains the release goals; this issue acts as a checklist to indicate progress, as well as a centralized discussion area of the release itself.
+
+* Unlike `release` issues, a `feature` issue is **not** created for each feature branch. Instead, a `feature` branch is used to store suggestions for improvements to be carried out in future releases. Example: I open an issue `feature/better-cooldown`, and the body of the issue describes the potential improvements.
+
+* A `patch` issue should ideally never be used. Unfortunately, bad code slips through the cracks, even after review, and can sometimes propagate to `master`. If so, a `patch` issue should be created and addressed immediately. **Note**: This is the only time other than releases that a PR should be created directly toward `master`.
