@@ -91,3 +91,7 @@ This will start an interactive rebase session. Type in `:q` to start the rebase.
 The syntax for this command is `<local-branch>:<remote-branch>`, i.e. you are pushing your local branch `3.1.0-music-screen` to the remote branch `3.2.0-music-screen`.
 
 Now, create a PR pointing toward `3.0.0-music-box` (there should be no merge conflicts!). When your PR is ready to be merged, then the release branch will simply perform a fast-forward merge to your feature branch. Nice!
+
+## Pull Request Review
+
+Each PR must have at least one reviewer, who looks through all of the code changes. For most changes, the PR reviewer need only look at the code itself, trusting that the author has tested the changes in the game. However, for major changes, the PR reviewer should also pull down the branch and test the new features before approval.
