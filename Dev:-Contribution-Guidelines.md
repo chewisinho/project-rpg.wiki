@@ -3,8 +3,11 @@
 ## Style
 
 1. Please use four spaces instead of tabs.
+
 2. Restrict the length of lines to 120 characters at most.
+
 3. Every class, method, and instance/class variable should have a docstring which describes the purpose and behavior of the object.
+
 4. Explicitly write out all braces, and leave closing braces on their own lines. Examples:
 
 **Bad**:
@@ -32,16 +35,18 @@ Starting from release 2.0.0, we will abide by the following Git guidelines. The 
 The format of the version numbers is `<release>.<feature>.<patch>`. In summary,
 
 * A **release** is a group of features. At the start of each development cycle, a list of features will be agreed upon for the following release. Once each feature in the list is finished, then the entire update will be released at once, and the release number will be incremented. _Historical Note_: Version 1.0.0 is the text-based pilot of the game, while version 2.0.0 is the first official release.
+
 * A **feature** is an extra addition to gameplay, which can include new content, new locations, etc. Features also include backend developments, such as a change to the database system. Essentially, anything that is not a bug fix or minor reorganization of the code is a feature.
+
 * A **patch** is a bug fix or minor change (e.g. adding a getter method to an existing class).
 
 ## Feature Branches and Pull Requests
 
-Never merge a branch immediately into `master`. Always create a pull request (PR) instead.
+* Never merge a branch immediately into `master`. Always create a pull request (PR) instead.
 
-All branches will start with the version number, followed by a hyphen, and ending with a short, descriptive name for the change. Use hyphens in branch names, not underscores.
+* All branches will start with the version number, followed by a hyphen, and ending with a short, descriptive name for the change. Use hyphens in branch names, not underscores.
 
-At the start of a development cycle, one release branch will be created from `master`. All subsequent development on the release will start by branching off of the release branch. This will be the feature branch; when the feature branch is ready, create a PR (pointing at the _release branch_, not `master`). When the PR is ready to be merged, then the PR is merged into the release branch. In this way, the release branch will accumulate commits until it contains all of the release goals, and then the release branch will be merged into `master`.
+* At the start of a development cycle, one release branch will be created from `master`. All subsequent development on the release will start by branching off of the release branch. This will be the feature branch; when the feature branch is ready, create a PR (pointing at the _release branch_, not `master`). When the PR is ready to be merged, then the PR is merged into the release branch. In this way, the release branch will accumulate commits until it contains all of the release goals, and then the release branch will be merged into `master`.
 
 If at any point you observe a bug in the code:
 
@@ -51,7 +56,7 @@ If at any point you observe a bug in the code:
 
 3. If the bug is on the release branch, then branch out from the release branch and create a patch branch, which is pointed at the release branch.
 
-If the release branch is updated while you are developing your feature, make sure to `rebase` (do not merge). This is covered in the example below.
+* If the release branch is updated while you are developing your feature, make sure to `rebase` (do not merge). This is covered in the example below.
 
 ### Example
 
