@@ -11,12 +11,12 @@
 4. Explicitly write out all braces, and leave closing braces on their own lines. Examples:
 
 **Bad**:
-```
+```java
 if (condition) doSomething();
 ```
 
 **Good**:
-```
+```java
 if (condition) {
     doSomething();
 }
