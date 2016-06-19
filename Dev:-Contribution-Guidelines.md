@@ -44,8 +44,11 @@ All branches will start with the version number, followed by a hyphen, and endin
 At the start of a development cycle, one release branch will be created from `master`. All subsequent development on the release will start by branching off of the release branch. This will be the feature branch; when the feature branch is ready, create a PR (pointing at the _release branch_, not `master`). When the PR is ready to be merged, then the PR is merged into the release branch. In this way, the release branch will accumulate commits until it contains all of the release goals, and then the release branch will be merged into `master`.
 
 If at any point you observe a bug in the code:
+
 1. If the bug occurs in the feature branch you were working on, then simply make another commit and push to the feature branch. No need to create another branch for the fix.
+
 2. If the bug occurs in a feature branch that someone else is working on, then branch out and create a patch branch with the fix. Then, create a PR pointed at the feature branch. The goal is to ensure that only one person is working on each feature branch.
+
 3. If the bug is on the release branch, then branch out from the release branch and create a patch branch, which is pointed at the release branch.
 
 If the release branch is updated while you are developing your feature, make sure to `rebase` (do not merge). This is covered in the example below.
