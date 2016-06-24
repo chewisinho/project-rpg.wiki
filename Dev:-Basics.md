@@ -9,6 +9,7 @@ First, clone the repository onto your local machine.
 ## Directory Structure
 
     -> archive
+    -> scripts
     -> src
         -> lib
         -> project_rpg
