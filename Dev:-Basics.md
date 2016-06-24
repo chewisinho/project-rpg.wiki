@@ -16,6 +16,8 @@ First, clone the repository onto your local machine.
             -> behaviors
             -> database
                 -> courses
+                -> cutscenes
+                    -> raw
                 -> dungeons
                 -> monsters
                 -> skills
@@ -23,6 +25,9 @@ First, clone the repository onto your local machine.
                 -> audio
 
 * `archive`: Contains old, deprecated code for historical purposes only.
+
+* `scripts`: Contains utility scripts which assist with development, but are non-essential for the actual game.
+
 * `src`: Contains the Make utility (described below). This is the working directory, where all of the code lives.
 * `src/lib`: Contains external JARs and other dependencies.
 * `src/project_rpg`: Main directory for Project RPG files.
@@ -30,11 +35,13 @@ First, clone the repository onto your local machine.
 * `src/project_rpg/behaviors`: Contains logic for the behavior of tokens during a dungeon.
 * `src/project_rpg/database`: Contains the JSON schemas for the database.
 * `src/project_rpg/database/courses`: Contains the data for courses.
+* `src/project_rpg/database/cutscenes`: Contains the JSON data for cutscenes. You should not have to write any JSON cutscene files yourself; the Python script will take care of that.
+* `src/project_rpg/database/cutscenes/raw`: Contains the raw text input for cutscenes. The text files are parsed into JSON using the Python script (see [Adding Cutscenes](https://github.com/chewisinho/project-rpg/wiki/Adding-Cutscenes)).
 * `src/project_rpg/database/dungeons`: Contains the data for dungeons.
 * `src/project_rpg/database/monsters`: Contains the data for monsters.
 * `src/project_rpg/database/skills`: Contains the data for skills.
 * `src/project_rpg/resources`: Resources (additional files) used in the game.
-* `src/project_rpg/resources/audio`: Contains the audio files, in `.wav` format (maximum size 10 MB).
+* `src/project_rpg/resources/audio`: Contains the audio files, in `.wav` format. The maximum size of an audio file is 10 MB; if your file is larger than 10 MB, compress it first.
 
 ## The Make Utility
 
