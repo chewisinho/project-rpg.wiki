@@ -2,29 +2,13 @@
 
 ## Style
 
-1. Please use four spaces instead of tabs.
-
-2. Restrict the length of lines to 100 characters at most.
-
-3. Every class, method, and instance/class variable should have a docstring which describes the purpose and behavior of the object.
-
-4. Explicitly write out all braces, and leave closing braces on their own lines. Examples:
-
-**Bad**:
-```java
-if (condition) doSomething();
-```
-
-**Good**:
-```java
-if (condition) {
-    doSomething();
-}
-```
+We will follow (Google's style conventions)[http://checkstyle.sourceforge.net/google_style.html]. The `make style` command on the Make utility is meant to facilitate the use of good style. Note that the style check is currently **not required**, since the existing code base requires cleaning first.
 
 ## Testing
 
-Currently, we do not have any requirements for writing tests. However, you must ensure that your code runs (do `make && make run` and test out the change you have made) before committing.
+We now have JUnit tests that can be run using the command `make test`. Please run this command and ensure that the unit tests pass, and run the game manually to ensure that your changes are working as intended.
+
+If a problem is detected during compilation time or is caught by one of the unit tests, then simply fix your errors. However, if a problem is detected that is not caught at either of the two stages, then you should write another unit test that would catch the problem in the future.
 
 ## Git Practices
 
