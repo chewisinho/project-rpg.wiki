@@ -53,3 +53,5 @@ The Make utility is a convenience tool for compiling and running the game. The M
 * `make`: Compiles all Java files with the dependencies into the `src/classes` directory.
 * `make clean`: Sometimes, changes in the code are not reflected in the class files after compilation. When you suspect that this may be the case, use the `make clean` command to remove `.class` files.
 * `make run`: Launches the game with the dependencies.
+* `make style`: Performs a style check against [Google's style conventions](http://checkstyle.sourceforge.net/google_style.html).
+* `make test`: Compiles and runs all JUnit tests, outputting the failures.
