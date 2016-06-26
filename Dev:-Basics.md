@@ -11,6 +11,7 @@ First, clone the repository onto your local machine.
     -> archive
     -> scripts
     -> src
+        -> classes
         -> lib
         -> project_rpg
             -> audio
@@ -29,9 +30,10 @@ First, clone the repository onto your local machine.
 
 * `scripts`: Contains utility scripts which assist with development, but are non-essential for the actual game.
 
-* `src`: Contains the Make utility (described below). This is the working directory, where all of the code lives.
+* `src`: Contains the Make utility (described below).
+* `src/classes`: The Make utility compiles all classes into this directory.
 * `src/lib`: Contains external JARs and other dependencies.
-* `src/project_rpg`: Main directory for Project RPG files.
+* `src/project_rpg`: This is the working directory, where all of the code lives.
 * `src/project_rpg/audio`: Contains logic for playing audio in the game.
 * `src/project_rpg/behaviors`: Contains logic for the behavior of tokens during a dungeon.
 * `src/project_rpg/database`: Contains the JSON schemas for the database.
@@ -48,6 +50,6 @@ First, clone the repository onto your local machine.
 
 The Make utility is a convenience tool for compiling and running the game. The Make utility should always be used from the `src` directory. The current commands are:
 
-* `make`: Compiles all Java files with the dependencies.
-* `make clean`: Sometimes, changes in the code are not reflected in the class files after compilation. When you suspect that this may be the case, use the `make clean` command to remove `.class` files in order to have a clean working directory.
+* `make`: Compiles all Java files with the dependencies into the `src/classes` directory.
+* `make clean`: Sometimes, changes in the code are not reflected in the class files after compilation. When you suspect that this may be the case, use the `make clean` command to remove `.class` files.
 * `make run`: Launches the game with the dependencies.
