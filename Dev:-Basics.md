@@ -25,6 +25,9 @@ First, clone the repository onto your local machine.
                 -> skills
             -> resources
                 -> audio
+    -> tests
+        -> lib
+        -> project_rpg_tests
 
 * `archive`: Contains old, deprecated code for historical purposes only.
 
@@ -45,6 +48,10 @@ First, clone the repository onto your local machine.
 * `src/project_rpg/database/skills`: Contains the data for skills.
 * `src/project_rpg/resources`: Resources (additional files) used in the game.
 * `src/project_rpg/resources/audio`: Contains the audio files, in `.wav` format. The maximum size of an audio file is 10 MB; if your file is larger than 10 MB, compress it first.
+
+* `tests`: The directory containing JUnit tests.
+* `tests/lib`: Contains external JARs specific for testing, i.e. JUnit itself.
+* `tests/project_rpg_tests`: Contains all JUnit tests for Project RPG source files.
 
 ## The Make Utility
 
