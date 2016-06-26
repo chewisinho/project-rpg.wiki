@@ -86,6 +86,6 @@ GitHub issues follow the naming convention `<importance>/<name>`, where `importa
 
 * At the start of a development cycle, one `release` issue is created which contains the release goals; this issue acts as a checklist to indicate progress, as well as a centralized discussion area of the release itself.
 
-* Unlike `release` issues, a `feature` issue is **not** created for each feature branch. Instead, a `feature` branch is used to store suggestions for improvements to be carried out in future releases. Example: I open an issue `feature/better-cooldown`, and the body of the issue describes the potential improvements.
+* Unlike `release` issues, a `feature` issue is **not** created for each feature branch. Instead, a `feature` issue is used to store suggestions for improvements to be carried out in future releases. Example: I open an issue `feature/better-cooldown`, and the body of the issue describes the potential improvements.
 
 * A `patch` issue should ideally never be used. Unfortunately, bad code slips through the cracks, even after review, and can sometimes propagate to `master`. If so, a `patch` issue should be created and addressed immediately. **Note**: This is the only time other than releases that a PR should be created directly toward `master`.
