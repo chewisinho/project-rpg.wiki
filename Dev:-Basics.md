@@ -13,6 +13,7 @@ First, clone the repository onto your local machine.
     -> src
         -> classes
         -> lib
+            -> utils
         -> project_rpg
             -> audio
             -> behaviors
@@ -36,6 +37,7 @@ First, clone the repository onto your local machine.
 * `src`: Contains the Make utility (described below).
 * `src/classes`: The Make utility compiles all classes into this directory.
 * `src/lib`: Contains external JARs and other dependencies.
+* `src/lib/utils`: Contains additional utility files (both internal and external) that do not live in a JAR file. Any file that lives here must belong to the package `utils`.
 * `src/project_rpg`: This is the working directory, where all of the code lives.
 * `src/project_rpg/audio`: Contains logic for playing audio in the game.
 * `src/project_rpg/behaviors`: Contains logic for the behavior of tokens during a dungeon.
