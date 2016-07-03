@@ -24,6 +24,7 @@ First, clone the repository onto your local machine.
                 -> dungeons
                 -> monsters
                 -> skills
+            -> enums
             -> resources
                 -> audio
     -> tests
@@ -48,6 +49,7 @@ First, clone the repository onto your local machine.
 * `src/project_rpg/database/dungeons`: Contains the data for dungeons.
 * `src/project_rpg/database/monsters`: Contains the data for monsters.
 * `src/project_rpg/database/skills`: Contains the data for skills.
+* `src/project_rpg/enums`: Contains all of the `enum` classes used in Project RPG.
 * `src/project_rpg/resources`: Resources (additional files) used in the game.
 * `src/project_rpg/resources/audio`: Contains the audio files, in `.wav` format. The maximum size of an audio file is 10 MB; if your file is larger than 10 MB, compress it first.
 
