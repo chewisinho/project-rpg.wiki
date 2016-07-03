@@ -16,10 +16,10 @@ Reduces the number of channels to one (mono), compressing the audio.
 
 Changes the sampling rate of the audio, which can also compress the file. Here is a convenient list of sampling rates to use, if compression is necessary:
 
-    8,000
-    11,025
-    16,000
-    22,050
-    32,000
-    37,800
-    44,100
+* 8,000
+* 11,025
+* 16,000
+* 22,050
+* 32,000
+* 37,800
+* 44,100
