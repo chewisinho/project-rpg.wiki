@@ -15,8 +15,6 @@ First, clone the repository onto your local machine.
         -> lib
             -> utils
         -> project_rpg
-            -> audio
-            -> behaviors
             -> database
                 -> courses
                 -> cutscenes
@@ -40,8 +38,6 @@ First, clone the repository onto your local machine.
 * `src/lib`: Contains external JARs and other dependencies.
 * `src/lib/utils`: Contains additional utility files (both internal and external) that do not live in a JAR file. Any file that lives here must belong to the package `utils`.
 * `src/project_rpg`: This is the working directory, where all of the code lives.
-* `src/project_rpg/audio`: Contains logic for playing audio in the game.
-* `src/project_rpg/behaviors`: Contains logic for the behavior of tokens during a dungeon.
 * `src/project_rpg/database`: Contains the JSON schemas for the database.
 * `src/project_rpg/database/courses`: Contains the data for courses.
 * `src/project_rpg/database/cutscenes`: Contains the JSON data for cutscenes. You should not have to write any JSON cutscene files yourself; the Python script will take care of that.
