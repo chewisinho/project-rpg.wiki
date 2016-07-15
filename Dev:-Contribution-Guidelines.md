@@ -2,7 +2,10 @@
 
 ## Style
 
-We will follow [Google's style conventions](http://checkstyle.sourceforge.net/google_style.html). The `make style` command on the Make utility is meant to facilitate the use of good style. Note that the style check is currently **not required**, since the existing code base requires cleaning first.
+We will follow [Google's style conventions](http://checkstyle.sourceforge.net/google_style.html). The `make style` command on the Make utility is meant to facilitate the use of good style. Before pushing your code, always run `make style` first! Some other guidelines to keep in mind:
+
+* Always use an access modifier (`public`, `protected`, or `private`). Use the most restrictive access modifier possible.
+* Whenever sensible, alphabetize methods and variables to find them more easily.
 
 ## Testing
 
