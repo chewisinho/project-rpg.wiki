@@ -31,7 +31,7 @@ The format of the version numbers is `<release>.<feature>.<patch>`. In summary,
 
 * Never merge a branch immediately into `master`. Always create a pull request (PR) instead.
 
-* All branches will start with the version number, followed by a hyphen, and ending with a short, descriptive name for the change. Use hyphens in branch names, not underscores.
+* All branches will have a short, descriptive name for the change. Use hyphens in branch names, not underscores. In addition, release branches will start with the version number.
 
 * At the start of a development cycle, one release branch will be created from `master`. All subsequent development on the release will start by branching off of the release branch. This will be the feature branch; when the feature branch is ready, create a PR (pointing at the _release branch_, not `master`). When the PR is ready to be merged, then the PR is merged into the release branch. In this way, the release branch will accumulate commits until it contains all of the release goals, and then the release branch will be merged into `master`.
 
@@ -61,21 +61,17 @@ Alternatively, if you already have the `3.0.0-music-box` branch on your local ma
 
 Next, create your feature branch.
 
-    $ git checkout -b 3.1.0-music-box-screen
-    $ git push -u origin 3.1.0-music-box-screen
+    $ git checkout -b music-box-screen
+    $ git push -u origin music-box-screen
 
-The `-u` flag sets the upstream branch. Once the upstream branch is set, you can simply use `git push`. Continue your development, accumulating commits. Uh oh, you notice that someone else was developing a feature `3.1.0-music-box-loader` and the change was merged into the feature branch before yours! No problem: The first step is to `rebase` so that your changes will appear on top of the `3.1.0-music-box-loader` changes.
+The `-u` flag sets the upstream branch. Once the upstream branch is set, you can simply use `git push`. Continue your development, accumulating commits. Uh oh, you notice that someone else was developing a feature `music-box-loader` and the change was merged into the feature branch before yours! No problem: The first step is to `rebase` so that your changes will appear on top of the `music-box-loader` changes.
 
     $ git checkout 3.0.0-music-box
     $ git pull
-    $ git checkout 3.1.0-music-box-screen
-    $ git rebase -i master
+    $ git checkout music-box-screen
+    $ git rebase -i 3.0.0-music-box
 
-This will start an interactive rebase session. Type in `:q` to start the rebase. You may encounter merge conflicts along the way; it is your responsibility to fix them. When the rebase is complete, you may now create a branch with version 3.2.0 (notice that the feature version was incremented).
-
-    $ git push -u origin 3.1.0-music-box-screen:3.2.0-music-box-screen
-
-The syntax for this command is `<local-branch>:<remote-branch>`, i.e. you are pushing your local branch `3.1.0-music-screen` to the remote branch `3.2.0-music-screen`.
+This will start an interactive rebase session. Type in `:q` to start the rebase. You may encounter merge conflicts along the way; it is your responsibility to fix them. When the rebase is complete, you may now push your changes.
 
 Now, create a PR pointing toward `3.0.0-music-box` (there should be no merge conflicts!). When your PR is ready to be merged, then the release branch will simply perform a fast-forward merge to your feature branch. Nice!
 
